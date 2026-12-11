@@ -325,6 +325,7 @@ document.getElementById('sampleForm').addEventListener('submit',function(e){
     _subject:'Free sample request — WaveClips Studio website',
     _template:'table'
   };
+  fetch('/api/notify',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}).catch(function(){});
   fetch('https://formsubmit.co/ajax/8a92fd29d056123bed7835b63a800a1a',{
     method:'POST',
     headers:{'Content-Type':'application/json','Accept':'application/json'},
