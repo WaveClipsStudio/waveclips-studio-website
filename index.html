@@ -9,110 +9,92 @@
 <meta property="og:description" content="Content & account management for creators and small businesses. Free sample before you pay.">
 <meta property="og:type" content="website">
 <style>
-:root{--navy:#071633;--navy2:#0b2150;--yellow:#ffc400;--ink:#0e1a33;--muted:#5b6b8c;--bg:#f6f8fd;--card:#fff;--line:#e3e9f6}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+:root{--navy:#071633;--navy2:#0b2150;--yellow:#ffc400;--ink:#0e1a33;--muted:#5b6b8c;--bg:#ffffff;--alt:#f6f8fd;--card:#fff;--line:#e3e9f6}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:10;background:rgba(7,22,51,.96);color:#fff}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;letter-spacing:.2px}
-.logo-mark{width:38px;height:38px;border-radius:10px;background:var(--yellow);color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.2rem}
-.logo span{color:var(--yellow)}
-.nav-links{display:flex;gap:22px;font-size:.95rem;color:#cdd9f2}
-.nav-links a:hover{color:#fff}
-.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;font-size:1rem;transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn-yellow{background:var(--yellow);color:var(--navy);box-shadow:0 8px 24px rgba(255,196,0,.35)}
-.btn-ghost{border:2px solid rgba(255,255,255,.45);color:#fff}
-.btn-navy{background:var(--navy);color:#fff}
-.hero{background:radial-gradient(900px 480px at 85% -10%,#17409b 0%,transparent 60%),linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:72px 0 84px}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--navy)}
+.logo-mark{width:38px;height:38px;border-radius:10px;background:var(--yellow);color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:900}
+.logo span{color:#d99e00}.nav-links{display:flex;gap:20px;font-size:.94rem;color:var(--muted);font-weight:600}
+.nav-links a:hover{color:var(--navy)}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}.btn-yellow{background:var(--yellow);color:var(--navy);box-shadow:0 8px 24px rgba(255,196,0,.35)}
+.btn-ghost{border:2px solid rgba(255,255,255,.45);color:#fff}.btn-navy{background:var(--navy);color:#fff}
+.hero{background:radial-gradient(900px 480px at 85% -10%,#17409b 0%,transparent 60%),linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:80px 0 92px;text-align:center}
 .eyebrow{display:inline-block;background:rgba(255,196,0,.16);color:var(--yellow);border:1px solid rgba(255,196,0,.45);padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:700;letter-spacing:.4px;text-transform:uppercase}
-.hero h1{font-size:clamp(2.1rem,6vw,3.6rem);line-height:1.12;margin:20px 0 16px;max-width:760px}
-.hero h1 em{font-style:normal;color:var(--yellow)}
-.hero p.lead{font-size:clamp(1.05rem,2.6vw,1.25rem);color:#cdd9f2;max-width:680px}
-.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero h1{font-size:clamp(2.2rem,6vw,3.7rem);line-height:1.12;margin:22px auto 16px;max-width:820px}
+.hero h1 em{font-style:normal;color:var(--yellow)}.hero p.lead{font-size:clamp(1.05rem,2.6vw,1.25rem);color:#cdd9f2;max-width:720px;margin:0 auto}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px;justify-content:center}
 .hero-note{margin-top:18px;color:#9fb2d8;font-size:.95rem}
-section{padding:68px 0}
-h2{font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.2;margin-bottom:10px}
-.sub{color:var(--muted);max-width:700px;margin-bottom:36px;font-size:1.05rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-a.card{display:block;cursor:pointer;transition:transform .15s,box-shadow .15s}a.card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(11,33,80,.12);border-color:var(--yellow)}a.big-card{display:block;cursor:pointer;transition:transform .15s}a.big-card:hover{transform:translateY(-3px)}a.tag{cursor:pointer}a.tag:hover{border-color:var(--yellow);background:#fff8db}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 4px 18px rgba(11,33,80,.05)}
-.card .icon{width:46px;height:46px;border-radius:12px;background:#fff3c4;display:flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:14px}
-.card h3{font-size:1.08rem;margin-bottom:6px}
-.card p{color:var(--muted);font-size:.96rem}
-.offer{background:linear-gradient(135deg,var(--yellow),#ffda4d);border-radius:20px;padding:36px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
-.offer h2{margin:0 0 6px;color:var(--navy)}
-.offer p{color:#4a3a00;max-width:560px}
-.price{font-size:2.6rem;font-weight:900;color:var(--navy);line-height:1}
-.price small{font-size:1rem;font-weight:700}
-.two-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
-.big-card{background:var(--navy);color:#fff;border-radius:20px;padding:32px}
-.big-card h3{font-size:1.35rem;margin-bottom:8px}
-.big-card p{color:#cdd9f2;margin-bottom:16px}
-.big-card .from{font-size:1.7rem;font-weight:900;color:var(--yellow)}
-.big-card .fine{font-size:.88rem;color:#9fb2d8;margin-top:10px}
-.tags{display:flex;flex-wrap:wrap;gap:10px}
-.tag{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:.95rem;font-weight:600}
-.product{display:flex;flex-direction:column;gap:8px}
-.product .p-price{font-weight:900;font-size:1.25rem;color:var(--navy)}
-.product .p-price.free{color:#0a7d42}
-.product a.buy{margin-top:auto;padding-top:10px;font-weight:700;color:#0b4fd6}
+.cat-strip{background:var(--alt);border-bottom:1px solid var(--line);padding:18px 0}
+.cat-strip .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.cat-strip a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;font-size:.92rem;color:var(--navy)}
+.cat-strip a:hover{border-color:var(--yellow);background:#fff8db}
+section{padding:72px 0}section.alt{background:var(--alt)}
+.cat-label{display:inline-block;color:#b88600;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;font-size:.82rem;margin-bottom:8px}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);line-height:1.2;margin-bottom:10px;color:var(--navy)}
+.sub{color:var(--muted);max-width:720px;margin-bottom:38px;font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+a.card{display:block;cursor:pointer;transition:transform .15s,box-shadow .15s}
+a.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(11,33,80,.13);border-color:var(--yellow)}
+a.big-card{display:block;cursor:pointer;transition:transform .15s}a.big-card:hover{transform:translateY(-4px)}
+a.tag{cursor:pointer}a.tag:hover{border-color:var(--yellow);background:#fff8db}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 4px 18px rgba(11,33,80,.05)}
+.card .icon{width:56px;height:56px;border-radius:16px;background:#fff3c4;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:16px}
+.grid .card:nth-child(4n+2) .icon{background:#e3ecff}.grid .card:nth-child(4n+3) .icon{background:#e6f7ee}.grid .card:nth-child(4n) .icon{background:#ffe9ec}
+.card h3{font-size:1.1rem;margin-bottom:6px;color:var(--navy)}.card p{color:var(--muted);font-size:.96rem}
+.offer{background:linear-gradient(135deg,var(--yellow),#ffda4d);border-radius:22px;padding:38px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.offer h2{margin:0 0 6px}.offer p{color:#4a3a00;max-width:560px}.price{font-size:2.6rem;font-weight:900;color:var(--navy);line-height:1}
+.two-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.big-card{background:linear-gradient(150deg,var(--navy),var(--navy2));color:#fff;border-radius:22px;padding:34px}
+.big-card h3{font-size:1.4rem;margin-bottom:8px}.big-card p{color:#cdd9f2;margin-bottom:16px}
+.big-card .from{font-size:1.7rem;font-weight:900;color:var(--yellow)}.big-card .fine{font-size:.88rem;color:#9fb2d8;margin-top:10px}
+.tags{display:flex;flex-wrap:wrap;gap:10px}.tag{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:.95rem;font-weight:600}
+.product{display:flex;flex-direction:column;gap:8px}.product .p-price{font-weight:900;font-size:1.25rem;color:var(--navy)}
+.product .p-price.free{color:#0a7d42}.product a.buy{margin-top:auto;padding-top:10px;font-weight:700;color:#0b4fd6}
 .product a.buy:hover{text-decoration:underline}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:step}
-.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
-.step::before{counter-increment:step;content:counter(step);display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--yellow);font-weight:900;margin-bottom:14px}
-.step h3{margin-bottom:6px}
-.step p{color:var(--muted);font-size:.96rem}
-.cta{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;text-align:center;border-radius:24px;padding:56px 28px}
-.cta p{color:#cdd9f2;max-width:600px;margin:10px auto 28px}
-footer{background:var(--navy);color:#9fb2d8;padding:36px 0;font-size:.95rem}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
-footer a{color:#cdd9f2}
-footer a:hover{color:#fff}
-.form-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px;max-width:640px;margin:0 auto;box-shadow:0 8px 30px rgba(11,33,80,.07)}
+.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.step::before{counter-increment:step;content:counter(step);display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--yellow);font-weight:900;margin-bottom:14px}
+.step h3{margin-bottom:6px;color:var(--navy)}.step p{color:var(--muted);font-size:.96rem}
+.cta{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;text-align:center;border-radius:24px;padding:58px 28px}
+.cta h2{color:#fff}.cta p{color:#cdd9f2;max-width:600px;margin:10px auto 28px}
+footer{background:var(--navy);color:#9fb2d8;padding:38px 0;font-size:.95rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}footer a{color:#cdd9f2}footer a:hover{color:#fff}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px;max-width:640px;margin:0 auto;box-shadow:0 10px 34px rgba(11,33,80,.08)}
 .form-card label{display:block;font-weight:700;margin:16px 0 6px;font-size:.95rem}
-.form-card input,.form-card select,.form-card textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:1rem;background:#fbfcff}
+.form-card input,.form-card select,.form-card textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;background:#fbfcff}
 .form-card input:focus,.form-card select:focus,.form-card textarea:focus{outline:2px solid var(--yellow);border-color:var(--yellow)}
 .form-card button{width:100%;margin-top:22px;border:0;cursor:pointer;font:inherit}
 .form-note{color:var(--muted);font-size:.9rem;margin-top:14px;text-align:center}
 .form-ok{display:none;background:#e8f7ee;border:1px solid #b7e3c8;color:#0a5c33;border-radius:12px;padding:16px;margin-top:18px;font-weight:600}
 .form-err{display:none;background:#fdecec;border:1px solid #f3c2c2;color:#8a1f1f;border-radius:12px;padding:16px;margin-top:18px;font-weight:600}
-@media(max-width:640px){.nav-links{display:none}.hero{padding:52px 0 64px}section{padding:52px 0}.offer{padding:28px}.form-card{padding:24px}}
-</style>
-</head>
-<body>
-<header>
-  <div class="wrap nav">
-    <a class="logo" href="#"><span class="logo-mark">W</span>WaveClips&nbsp;<span>Studio</span></a>
-    <nav class="nav-links">
-      <a href="#services">Services</a>
-      <a href="#websites">Websites &amp; Apps</a>
-      <a href="#ads">Ads</a>
-      <a href="#products">Digital Products</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="btn btn-yellow" style="padding:10px 20px" href="https://www.fiverr.com/waveclipsstudio" target="_blank" rel="noopener">Order on Fiverr</a>
-  </div>
-</header>
+@media(max-width:760px){.nav-links{display:none}.hero{padding:56px 0 68px}section{padding:54px 0}.offer{padding:28px}.form-card{padding:24px}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="logo" href="#"><span class="logo-mark">W</span>WaveClips&nbsp;<span>Studio</span></a>
+<nav class="nav-links"><a href="#services">Content</a><a href="#websites">Websites &amp; Apps</a><a href="#ads">Ads</a><a href="#business-setup">Business Setup</a><a href="#products">Products</a><a href="#contact">Contact</a></nav>
+<a class="btn btn-yellow" style="padding:10px 20px" href="#sample">Free Sample</a>
+</div></header>
+<div class="hero"><div class="wrap">
+<span class="eyebrow">Free sample before you pay</span>
+<h1>Content &amp; account management that helps creators <em>grow</em></h1>
+<p class="lead">WaveClips Studio, by Ram Krishna, helps creators and small businesses with account management, thumbnails, scripts, titles, captions and complete content systems — so you can focus on creating while we handle the packaging and posting.</p>
+<div class="hero-cta"><a class="btn btn-yellow" href="#sample">Get a Free Sample</a><a class="btn btn-ghost" href="#services">See Services</a></div>
+<p class="hero-note">No advance needed to see our work — judge the free sample first, then decide.</p>
+</div></div>
+<div class="cat-strip"><div class="wrap">
+<a href="#services">🎬 Content Services</a><a href="#websites">🌐 Websites &amp; Apps</a><a href="#ads">📣 Ads</a><a href="#business-setup">🏪 Business Setup</a><a href="#products">📚 Digital Products</a><a href="#sample">🎁 Free Sample</a>
+</div></div>
 
-<div class="hero">
-  <div class="wrap">
-    <span class="eyebrow">Free sample before you pay</span>
-    <h1>Content &amp; account management that helps creators <em>grow</em></h1>
-    <p class="lead">WaveClips Studio, by Ram Krishna, helps creators and small businesses with account management, thumbnails, scripts, titles, captions and complete content systems — so you can focus on creating while we handle the packaging and posting.</p>
-    <div class="hero-cta">
-      <a class="btn btn-yellow" href="#sample">Get a Free Sample</a>
-      <a class="btn btn-ghost" href="#services">See Services</a>
-    </div>
-    <p class="hero-note">No advance needed to see our work — judge the free sample first, then decide.</p>
-  </div>
-</div>
+
+
 
 <section id="services">
   <div class="wrap">
-    <h2>Services for creators</h2>
+    <span class="cat-label">Content Services</span><h2>Services for creators</h2>
     <p class="sub">We look at your channel first, find what is holding your views back, and fix that — packaging, consistency and account care, not just editing.</p>
     <div class="grid">
       <a class="card" href="#sample" data-service="Social media account management"><div class="icon">🗂️</div><h3>Social Media Account Management</h3><p>Posting, scheduling and day-to-day care of your YouTube, Instagram and Facebook accounts.</p></a>
@@ -127,7 +109,7 @@ footer a:hover{color:#fff}
   </div>
 </section>
 
-<section style="padding-top:0">
+<section class="alt" style="padding-top:0">
   <div class="wrap">
     <div class="offer">
       <div>
@@ -145,7 +127,7 @@ footer a:hover{color:#fff}
 
 <section id="websites" style="padding-top:0">
   <div class="wrap">
-    <h2>Websites &amp; business apps</h2>
+    <span class="cat-label">Websites & Apps</span><h2>Websites &amp; business apps</h2>
     <p class="sub">For shops and small businesses that want to look professional online and manage daily work from their phone.</p>
     <div class="two-col">
       <a class="big-card" href="#sample" data-service="Website for my business">
@@ -164,9 +146,9 @@ footer a:hover{color:#fff}
   </div>
 </section>
 
-<section id="ads" style="padding-top:0">
+<section class="alt" id="ads" style="padding-top:0">
   <div class="wrap">
-    <h2>Google, YouTube &amp; social media ads</h2>
+    <span class="cat-label">Ads & Marketing</span><h2>Google, YouTube &amp; social media ads</h2>
     <p class="sub">Get calls, WhatsApp enquiries and admissions from people already searching for what you offer. We plan, set up and manage the ads — the ad budget stays in your own account, under your control.</p>
     <div class="grid">
       <a class="card" href="#sample" data-service="Google / YouTube / Facebook ads"><div class="icon">🔎</div><h3>Google Search &amp; Maps Ads</h3><p>Show up first when people search “best coaching near me” or your service in your city.</p></a>
@@ -180,7 +162,7 @@ footer a:hover{color:#fff}
 
 <section id="business-setup" style="padding-top:0">
   <div class="wrap">
-    <h2>Business setup &amp; design services</h2>
+    <span class="cat-label">Business Setup & Design</span><h2>Business setup &amp; design services</h2>
     <p class="sub">For shops, cafes, salons and local businesses that want customers to find them, trust them and order easily — plus career help for job seekers.</p>
     <div class="grid">
       <a class="card" href="#sample" data-service="WhatsApp Business setup + catalog"><div class="icon">💬</div><h3>WhatsApp Business Setup + Catalog</h3><p>Business profile, logo, timings, services and a product catalog, so customers can browse and order on WhatsApp.</p><p style="margin-top:10px"><strong style="color:var(--navy)">from ₹999</strong></p></a>
@@ -197,9 +179,9 @@ footer a:hover{color:#fff}
   </div>
 </section>
 
-<section style="padding-top:0">
+<section class="alt" style="padding-top:0">
   <div class="wrap">
-    <h2>More ways we can help</h2>
+    <span class="cat-label">More Services</span><h2>More ways we can help</h2>
     <p class="sub">One team for the small jobs that eat your day.</p>
     <div class="tags">
       <a class="tag" href="#sample" data-service="Something else">Video editing — Reels &amp; Shorts</a>
@@ -220,7 +202,7 @@ footer a:hover{color:#fff}
 
 <section id="products" style="padding-top:0">
   <div class="wrap">
-    <h2>Digital products</h2>
+    <span class="cat-label">Digital Products</span><h2>Digital products</h2>
     <p class="sub">Practical guides and packs for creators and freelancers. Start with the free mini guide.</p>
     <div class="grid">
       <div class="card product">
@@ -257,9 +239,9 @@ footer a:hover{color:#fff}
   </div>
 </section>
 
-<section style="padding-top:0">
+<section class="alt" style="padding-top:0">
   <div class="wrap">
-    <h2>How it works</h2>
+    <span class="cat-label">Process</span><h2>How it works</h2>
     <p class="sub">Simple, and you risk nothing at the start.</p>
     <div class="steps">
       <div class="step"><h3>Tell us about your channel</h3><p>Share your channel or business link by email or Fiverr.</p></div>
@@ -316,7 +298,7 @@ footer a:hover{color:#fff}
   </div>
 </section>
 
-<section id="contact" style="padding-top:0">
+<section class="alt" id="contact" style="padding-top:0">
   <div class="wrap">
     <div class="cta">
       <h2>Ready to grow your channel?</h2>
