@@ -71,7 +71,15 @@ footer{background:var(--navy);color:#9fb2d8;padding:36px 0;font-size:.95rem}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 footer a{color:#cdd9f2}
 footer a:hover{color:#fff}
-@media(max-width:640px){.nav-links{display:none}.hero{padding:52px 0 64px}section{padding:52px 0}.offer{padding:28px}}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px;max-width:640px;margin:0 auto;box-shadow:0 8px 30px rgba(11,33,80,.07)}
+.form-card label{display:block;font-weight:700;margin:16px 0 6px;font-size:.95rem}
+.form-card input,.form-card select,.form-card textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:1rem;background:#fbfcff}
+.form-card input:focus,.form-card select:focus,.form-card textarea:focus{outline:2px solid var(--yellow);border-color:var(--yellow)}
+.form-card button{width:100%;margin-top:22px;border:0;cursor:pointer;font:inherit}
+.form-note{color:var(--muted);font-size:.9rem;margin-top:14px;text-align:center}
+.form-ok{display:none;background:#e8f7ee;border:1px solid #b7e3c8;color:#0a5c33;border-radius:12px;padding:16px;margin-top:18px;font-weight:600}
+.form-err{display:none;background:#fdecec;border:1px solid #f3c2c2;color:#8a1f1f;border-radius:12px;padding:16px;margin-top:18px;font-weight:600}
+@media(max-width:640px){.nav-links{display:none}.hero{padding:52px 0 64px}section{padding:52px 0}.offer{padding:28px}.form-card{padding:24px}}
 </style>
 </head>
 <body>
@@ -95,7 +103,7 @@ footer a:hover{color:#fff}
     <h1>Content &amp; account management that helps creators <em>grow</em></h1>
     <p class="lead">WaveClips Studio, by Ram Krishna, helps creators and small businesses with account management, thumbnails, scripts, titles, captions and complete content systems — so you can focus on creating while we handle the packaging and posting.</p>
     <div class="hero-cta">
-      <a class="btn btn-yellow" href="mailto:ethnicbykriti@gmail.com?subject=Free%20sample%20request%20—%20WaveClips%20Studio">Get a Free Sample</a>
+      <a class="btn btn-yellow" href="#sample">Get a Free Sample</a>
       <a class="btn btn-ghost" href="#services">See Services</a>
     </div>
     <p class="hero-note">No advance needed to see our work — judge the free sample first, then decide.</p>
@@ -243,13 +251,49 @@ footer a:hover{color:#fff}
   </div>
 </section>
 
+<section id="sample" style="padding-top:0">
+  <div class="wrap">
+    <h2 style="text-align:center">Get your free sample</h2>
+    <p class="sub" style="margin-left:auto;margin-right:auto;text-align:center">Fill this short form. We will look at your channel or business, make a free sample matched to your weakest point, and reply on your email or WhatsApp. No password, no advance.</p>
+    <form class="form-card" id="sampleForm">
+      <label for="f-name">Your name *</label>
+      <input id="f-name" name="name" required autocomplete="name" placeholder="e.g. Rahul Sharma">
+      <label for="f-contact">Email or WhatsApp number *</label>
+      <input id="f-contact" name="contact" required placeholder="Where should we send your sample?">
+      <label for="f-link">Your channel / page / business link</label>
+      <input id="f-link" name="link" placeholder="YouTube, Instagram or website link">
+      <label for="f-service">What do you need? *</label>
+      <select id="f-service" name="service" required>
+        <option value="">Choose a service</option>
+        <option>Social media account management</option>
+        <option>Thumbnail design</option>
+        <option>Script writing</option>
+        <option>Title &amp; caption writing</option>
+        <option>30-day content calendar</option>
+        <option>Google / YouTube / Facebook ads</option>
+        <option>Website for my business</option>
+        <option>App for my shop / business</option>
+        <option>Video editing — Reels &amp; Shorts</option>
+        <option>Something else</option>
+      </select>
+      <label for="f-msg">Anything we should know?</label>
+      <textarea id="f-msg" name="message" rows="3" placeholder="Your goal, your city, or what is not working right now"></textarea>
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <button class="btn btn-yellow" type="submit" id="f-btn">Send — Get My Free Sample</button>
+      <div class="form-ok" id="f-ok">Thank you! Your request has reached us. We will reply on your email or WhatsApp with your free sample.</div>
+      <div class="form-err" id="f-err">Sorry, the form could not send. Please email us directly: <a href="mailto:ethnicbykriti@gmail.com" style="text-decoration:underline">ethnicbykriti@gmail.com</a></div>
+      <p class="form-note">Your details are used only to reply to you. We never share them.</p>
+    </form>
+  </div>
+</section>
+
 <section id="contact" style="padding-top:0">
   <div class="wrap">
     <div class="cta">
       <h2>Ready to grow your channel?</h2>
       <p>Send your channel link and ask for a free sample. We reply with honest suggestions for your content — no pressure to buy.</p>
       <div class="hero-cta" style="justify-content:center;margin-top:0">
-        <a class="btn btn-yellow" href="mailto:ethnicbykriti@gmail.com?subject=Free%20sample%20request%20—%20WaveClips%20Studio">Email for a Free Sample</a>
+        <a class="btn btn-yellow" href="#sample">Get a Free Sample</a>
         <a class="btn btn-ghost" href="https://www.fiverr.com/waveclipsstudio" target="_blank" rel="noopener">Order on Fiverr</a>
       </div>
     </div>
@@ -266,5 +310,35 @@ footer a:hover{color:#fff}
     </div>
   </div>
 </footer>
+<script>
+document.getElementById('sampleForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var btn=document.getElementById('f-btn');
+  btn.disabled=true;btn.textContent='Sending...';
+  var data={
+    name:document.getElementById('f-name').value,
+    contact:document.getElementById('f-contact').value,
+    link:document.getElementById('f-link').value,
+    service:document.getElementById('f-service').value,
+    message:document.getElementById('f-msg').value,
+    _subject:'Free sample request — WaveClips Studio website',
+    _template:'table'
+  };
+  fetch('https://formsubmit.co/ajax/ethnicbykriti@gmail.com',{
+    method:'POST',
+    headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify(data)
+  }).then(function(r){return r.json()}).then(function(j){
+    if(j.success==='true'||j.success===true){
+      document.getElementById('f-ok').style.display='block';
+      document.getElementById('sampleForm').reset();
+      btn.textContent='Sent ✓';
+    }else{throw new Error('send failed')}
+  }).catch(function(){
+    document.getElementById('f-err').style.display='block';
+    btn.disabled=false;btn.textContent='Send — Get My Free Sample';
+  });
+});
+</script>
 </body>
 </html>
