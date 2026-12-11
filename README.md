@@ -4,8 +4,11 @@ Official website of **WaveClips Studio** by Ram Krishna: content & account
 management for creators and small businesses — thumbnails, scripts, titles &
 captions, content calendars, websites, shop/business apps, ads, WhatsApp
 Business setup + catalog (from ₹999), Google Business Profile setup (from
-₹999), menu / price-list design (from ₹499), AI product photos (₹99/photo)
-and resume + LinkedIn profile (from ₹299).
+₹999), menu / price-list design (from ₹499), AI product photos (₹99/photo),
+resume + LinkedIn profile (from ₹299), birthday / anniversary videos (from
+₹299), invitation videos & cards (from ₹399), logo design (from ₹499),
+Excel / sheet hisaab systems (from ₹999) and online order form setup (from
+₹999).
 Free sample before you pay.
 
 ## What this is
