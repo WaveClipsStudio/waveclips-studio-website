@@ -38,7 +38,7 @@ section{padding:68px 0}
 h2{font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.2;margin-bottom:10px}
 .sub{color:var(--muted);max-width:700px;margin-bottom:36px;font-size:1.05rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 4px 18px rgba(11,33,80,.05)}
+a.card{display:block;cursor:pointer;transition:transform .15s,box-shadow .15s}a.card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(11,33,80,.12);border-color:var(--yellow)}a.big-card{display:block;cursor:pointer;transition:transform .15s}a.big-card:hover{transform:translateY(-3px)}a.tag{cursor:pointer}a.tag:hover{border-color:var(--yellow);background:#fff8db}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 4px 18px rgba(11,33,80,.05)}
 .card .icon{width:46px;height:46px;border-radius:12px;background:#fff3c4;display:flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:14px}
 .card h3{font-size:1.08rem;margin-bottom:6px}
 .card p{color:var(--muted);font-size:.96rem}
@@ -115,14 +115,14 @@ footer a:hover{color:#fff}
     <h2>Services for creators</h2>
     <p class="sub">We look at your channel first, find what is holding your views back, and fix that — packaging, consistency and account care, not just editing.</p>
     <div class="grid">
-      <div class="card"><div class="icon">🗂️</div><h3>Social Media Account Management</h3><p>Posting, scheduling and day-to-day care of your YouTube, Instagram and Facebook accounts.</p></div>
-      <div class="card"><div class="icon">🖼️</div><h3>Thumbnail Design</h3><p>Bold, mobile-readable thumbnails made to earn the click.</p></div>
-      <div class="card"><div class="icon">✍️</div><h3>Script Writing</h3><p>Hooks and scripts for Shorts, Reels and faceless videos that hold attention.</p></div>
-      <div class="card"><div class="icon">🏷️</div><h3>Title &amp; Caption Writing</h3><p>Titles, captions, descriptions and hashtags written for search and clicks.</p></div>
-      <div class="card"><div class="icon">📅</div><h3>30-Day Content Calendar</h3><p>A full month of planned topics so you never run out of ideas.</p></div>
-      <div class="card"><div class="icon">👤</div><h3>Profile Setup</h3><p>Channel and profile setup — banner, bio, links and descriptions done right.</p></div>
-      <div class="card"><div class="icon">✂️</div><h3>Shorts from Old Videos</h3><p>Your long videos turned into Shorts and Reels that reach new viewers.</p></div>
-      <div class="card"><div class="icon">📈</div><h3>Views-Based Improvement</h3><p>We study what your audience actually watches and improve the next videos.</p></div>
+      <a class="card" href="#sample" data-service="Social media account management"><div class="icon">🗂️</div><h3>Social Media Account Management</h3><p>Posting, scheduling and day-to-day care of your YouTube, Instagram and Facebook accounts.</p></a>
+      <a class="card" href="#sample" data-service="Thumbnail design"><div class="icon">🖼️</div><h3>Thumbnail Design</h3><p>Bold, mobile-readable thumbnails made to earn the click.</p></a>
+      <a class="card" href="#sample" data-service="Script writing"><div class="icon">✍️</div><h3>Script Writing</h3><p>Hooks and scripts for Shorts, Reels and faceless videos that hold attention.</p></a>
+      <a class="card" href="#sample" data-service="Title & caption writing"><div class="icon">🏷️</div><h3>Title &amp; Caption Writing</h3><p>Titles, captions, descriptions and hashtags written for search and clicks.</p></a>
+      <a class="card" href="#sample" data-service="30-day content calendar"><div class="icon">📅</div><h3>30-Day Content Calendar</h3><p>A full month of planned topics so you never run out of ideas.</p></a>
+      <a class="card" href="#sample" data-service="Social media account management"><div class="icon">👤</div><h3>Profile Setup</h3><p>Channel and profile setup — banner, bio, links and descriptions done right.</p></a>
+      <a class="card" href="#sample" data-service="Video editing — Reels & Shorts"><div class="icon">✂️</div><h3>Shorts from Old Videos</h3><p>Your long videos turned into Shorts and Reels that reach new viewers.</p></a>
+      <a class="card" href="#sample" data-service="Social media account management"><div class="icon">📈</div><h3>Views-Based Improvement</h3><p>We study what your audience actually watches and improve the next videos.</p></a>
     </div>
   </div>
 </section>
@@ -137,7 +137,7 @@ footer a:hover{color:#fff}
       <div style="text-align:center">
         <div class="price">₹149</div>
         <p style="margin:6px 0 14px;font-weight:700">first Short / Reel</p>
-        <a class="btn btn-navy" href="mailto:ethnicbykriti@gmail.com?subject=Starter%20offer%20₹149%20—%20WaveClips%20Studio">Claim the Offer</a>
+        <a class="btn btn-navy" href="#sample" data-service="Video editing — Reels & Shorts">Claim the Offer</a>
       </div>
     </div>
   </div>
@@ -148,18 +148,18 @@ footer a:hover{color:#fff}
     <h2>Websites &amp; business apps</h2>
     <p class="sub">For shops and small businesses that want to look professional online and manage daily work from their phone.</p>
     <div class="two-col">
-      <div class="big-card">
+      <a class="big-card" href="#sample" data-service="Website for my business">
         <h3>Small Business Website</h3>
         <p>A clean, mobile-friendly website for your shop or service — with your services, prices and contact buttons.</p>
         <div class="from">from ₹3,999</div>
         <p class="fine">Domain and hosting are paid by you, in your own name, so the website always belongs to you.</p>
-      </div>
-      <div class="big-card">
+      </a>
+      <a class="big-card" href="#sample" data-service="App for my shop / business">
         <h3>Shop / Business App</h3>
         <p>Your own Android app for repair tracking, sales, stock and accounts — works on your phone, even without internet.</p>
         <div class="from">from ₹4,999 <span style="font-size:1rem;color:#cdd9f2">+ ₹499/month maintenance</span></div>
         <p class="fine">Built around how your shop actually works. Ask for a demo before you decide.</p>
-      </div>
+      </a>
     </div>
   </div>
 </section>
@@ -169,10 +169,10 @@ footer a:hover{color:#fff}
     <h2>Google, YouTube &amp; social media ads</h2>
     <p class="sub">Get calls, WhatsApp enquiries and admissions from people already searching for what you offer. We plan, set up and manage the ads — the ad budget stays in your own account, under your control.</p>
     <div class="grid">
-      <div class="card"><div class="icon">🔎</div><h3>Google Search &amp; Maps Ads</h3><p>Show up first when people search “best coaching near me” or your service in your city.</p></div>
-      <div class="card"><div class="icon">▶️</div><h3>YouTube Ads</h3><p>Video ads before videos and in Shorts — script and editing included.</p></div>
-      <div class="card"><div class="icon">📱</div><h3>Facebook, Instagram &amp; WhatsApp Ads</h3><p>Ads that bring people straight to your WhatsApp chat, page or profile.</p></div>
-      <div class="card"><div class="icon">🧪</div><h3>Test First, Then Grow</h3><p>Start with a small 7-day test. We show you the real numbers, then scale only what works.</p></div>
+      <a class="card" href="#sample" data-service="Google / YouTube / Facebook ads"><div class="icon">🔎</div><h3>Google Search &amp; Maps Ads</h3><p>Show up first when people search “best coaching near me” or your service in your city.</p></a>
+      <a class="card" href="#sample" data-service="Google / YouTube / Facebook ads"><div class="icon">▶️</div><h3>YouTube Ads</h3><p>Video ads before videos and in Shorts — script and editing included.</p></a>
+      <a class="card" href="#sample" data-service="Google / YouTube / Facebook ads"><div class="icon">📱</div><h3>Facebook, Instagram &amp; WhatsApp Ads</h3><p>Ads that bring people straight to your WhatsApp chat, page or profile.</p></a>
+      <a class="card" href="#sample" data-service="Google / YouTube / Facebook ads"><div class="icon">🧪</div><h3>Test First, Then Grow</h3><p>Start with a small 7-day test. We show you the real numbers, then scale only what works.</p></a>
     </div>
     <p class="sub" style="margin-top:22px;margin-bottom:0"><strong>Setup from ₹2,999 · Management ₹4,999/month · YouTube ad video from ₹999.</strong> Ad spend is paid by you in your own ad account — we never ask you to send ad money to us.</p>
   </div>
@@ -183,18 +183,18 @@ footer a:hover{color:#fff}
     <h2>More ways we can help</h2>
     <p class="sub">One team for the small jobs that eat your day.</p>
     <div class="tags">
-      <span class="tag">Video editing — Reels &amp; Shorts</span>
-      <span class="tag">Subtitles &amp; captions</span>
-      <span class="tag">Faceless UGC videos</span>
-      <span class="tag">Resume &amp; cover letters</span>
-      <span class="tag">Hindi ↔ English translation</span>
-      <span class="tag">Audio / video transcription</span>
-      <span class="tag">Blog &amp; product writing</span>
-      <span class="tag">Ebooks &amp; digital products for you</span>
-      <span class="tag">Social media &amp; ad copy</span>
-      <span class="tag">Data reports</span>
-      <span class="tag">Lead lists &amp; web research</span>
-      <span class="tag">Spreadsheet cleanup</span>
+      <a class="tag" href="#sample" data-service="Something else">Video editing — Reels &amp; Shorts</a>
+      <a class="tag" href="#sample" data-service="Something else">Subtitles &amp; captions</a>
+      <a class="tag" href="#sample" data-service="Something else">Faceless UGC videos</a>
+      <a class="tag" href="#sample" data-service="Something else">Resume &amp; cover letters</a>
+      <a class="tag" href="#sample" data-service="Something else">Hindi ↔ English translation</a>
+      <a class="tag" href="#sample" data-service="Something else">Audio / video transcription</a>
+      <a class="tag" href="#sample" data-service="Something else">Blog &amp; product writing</a>
+      <a class="tag" href="#sample" data-service="Something else">Ebooks &amp; digital products for you</a>
+      <a class="tag" href="#sample" data-service="Something else">Social media &amp; ad copy</a>
+      <a class="tag" href="#sample" data-service="Something else">Data reports</a>
+      <a class="tag" href="#sample" data-service="Something else">Lead lists &amp; web research</a>
+      <a class="tag" href="#sample" data-service="Something else">Spreadsheet cleanup</a>
     </div>
   </div>
 </section>
@@ -311,6 +311,7 @@ footer a:hover{color:#fff}
   </div>
 </footer>
 <script>
+document.querySelectorAll('[data-service]').forEach(function(el){el.addEventListener('click',function(){var sel=document.getElementById('f-service');for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===el.getAttribute('data-service')){sel.selectedIndex=i;break;}}});});
 document.getElementById('sampleForm').addEventListener('submit',function(e){
   e.preventDefault();
   var btn=document.getElementById('f-btn');
@@ -331,7 +332,8 @@ document.getElementById('sampleForm').addEventListener('submit',function(e){
   }).then(function(r){return r.json()}).then(function(j){
     if(j.success==='true'||j.success===true){
       document.getElementById('f-ok').style.display='block';
-      document.getElementById('sampleForm').reset();
+      document.querySelectorAll('[data-service]').forEach(function(el){el.addEventListener('click',function(){var sel=document.getElementById('f-service');for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===el.getAttribute('data-service')){sel.selectedIndex=i;break;}}});});
+document.getElementById('sampleForm').reset();
       btn.textContent='Sent ✓';
     }else{throw new Error('send failed')}
   }).catch(function(){
