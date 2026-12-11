@@ -7,8 +7,12 @@ Business setup + catalog (from ₹999), Google Business Profile setup (from
 ₹999), menu / price-list design (from ₹499), AI product photos (₹99/photo),
 resume + LinkedIn profile (from ₹299), birthday / anniversary videos (from
 ₹299), invitation videos & cards (from ₹399), logo design (from ₹499),
-Excel / sheet accounts systems (from ₹999) and online order form setup (from
-₹999).
+Excel / sheet accounts systems (from ₹999), online order form setup (from
+₹999), and gaming channel services from the client's own gameplay — gaming
+thumbnails (from ₹149), gameplay to Shorts (₹199/video), gaming montage
+videos (from ₹499), gaming channel setup (from ₹999), gaming logos (from
+₹499), gaming title/tags/description (₹99/video) and gaming channel
+management (from ₹4,999/month).
 Free sample before you pay.
 
 ## What this is
