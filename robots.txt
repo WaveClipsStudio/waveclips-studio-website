@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://waveclips-studio.vercel.app/sitemap.xml
